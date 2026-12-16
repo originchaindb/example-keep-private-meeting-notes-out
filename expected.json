@@ -1,0 +1,18 @@
+[
+  [
+    {
+      "id": "A",
+      "audience": "public"
+    },
+    {
+      "id": "B",
+      "audience": "staff"
+    }
+  ],
+  [
+    {
+      "id": "A",
+      "body": "studio on floor two"
+    }
+  ]
+]
