@@ -1,6 +1,6 @@
 # Keep private meeting notes out
 
-**Coworking spaces** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3602) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#keep-private-meeting-notes-out)
+**Coworking spaces** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3602)
 
 **What may a visitor see about the studio?** A front desk assistant needs to answer a location question without including internal notes in the model's input. A simple filter demonstrates the idea.
 
